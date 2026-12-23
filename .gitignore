@@ -1,0 +1,11 @@
+# Dades (no es pugen: són grans i tenen la seva pròpia llicència; vegeu README)
+data/*
+!data/.gitkeep
+*.csv
+*.gpkg
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
